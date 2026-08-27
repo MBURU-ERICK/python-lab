@@ -11,3 +11,6 @@ else:
 
 
 print("Farenheit =",celsius_to_fahrenheit(number))
+
+name=input("Enter your name: ")
+print(greet(name))
